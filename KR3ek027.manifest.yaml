@@ -26,12 +26,12 @@ assets:
   - {seq: 6, filename: KR3ek027_006.yaml, hash: 'sha256:2ba5741f62a699096b404c41cc3b2eb15f20c2d0f88ad1fe21e3f500630d214a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ek027_000.markers.yaml, hash: 'sha256:bc4eaa129ec87a7f46fa6b222abbf4310a55c51c793b2fc172259872ac4572e9'}
-  - {seq: 1, role: markers, filename: assets/KR3ek027_001.markers.yaml, hash: 'sha256:b55bf28548aeb48d3c20aee3736f5c4ccbb2493c9b55c0526aa6bd1294f60550'}
-  - {seq: 2, role: markers, filename: assets/KR3ek027_002.markers.yaml, hash: 'sha256:7e58d3f1d909d597865264be2d3f65da306e4495f93fca1b1964741adea315fc'}
-  - {seq: 3, role: markers, filename: assets/KR3ek027_003.markers.yaml, hash: 'sha256:c3a8a8f147f27418118cc733ed4c68f3c0e67435ab312dec36d5c9671c99d12c'}
-  - {seq: 4, role: markers, filename: assets/KR3ek027_004.markers.yaml, hash: 'sha256:ffeee23bea1a6638d7d825b27d4b40ac67c0cb12e3d8360c8b340e3259ba6d6a'}
-  - {seq: 5, role: markers, filename: assets/KR3ek027_005.markers.yaml, hash: 'sha256:3f12d86a6a75d7e555496fb17276ef6e5c41cf1fdc59f66c92c2a58fab698cf5'}
-  - {seq: 6, role: markers, filename: assets/KR3ek027_006.markers.yaml, hash: 'sha256:8b0fc8ed76ff912d070795c654253b1bf8c55732f4c4877b4988ed1fdba551b2'}
+  - {seq: 1, role: markers, filename: assets/KR3ek027_001.markers.yaml, hash: 'sha256:41111be735def49c3ae9f031ce047dc3e9bd4046c5ddeb1ba7b907829bfd5d61'}
+  - {seq: 2, role: markers, filename: assets/KR3ek027_002.markers.yaml, hash: 'sha256:d31927e4c497705de9d57046eea0b75bc477821443c5b848a84878cbe0bc555d'}
+  - {seq: 3, role: markers, filename: assets/KR3ek027_003.markers.yaml, hash: 'sha256:5057fec2411b0232b144964efc3238f8e227f6750e95350d29cd117323c38a83'}
+  - {seq: 4, role: markers, filename: assets/KR3ek027_004.markers.yaml, hash: 'sha256:f3c3914c951f143c9a71262ff8c09a593857beb7839e50fdb941dc700b6b5890'}
+  - {seq: 5, role: markers, filename: assets/KR3ek027_005.markers.yaml, hash: 'sha256:6a337dce48f3e6bc0b1f0bea8912853d8ed8f2739b20149be6689b33885705de'}
+  - {seq: 6, role: markers, filename: assets/KR3ek027_006.markers.yaml, hash: 'sha256:17b30eb2e2d23d1cd7ddb4f96dd3e9e85e338d557fe798b27b34320374c6dce9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -3483,7 +3483,7 @@ table_of_contents:
   label: 驢涎馬汗瘡
   type: section
   level: 3
-hash: sha256:e36710a1ac442d2a3adf6b06fea21761374a35d4ef1ce6936043b10dba3f0e98
+hash: sha256:e2ed13f4296d281e4d92d18e6f1774e6bdd324eefe798c0ca72425501ad78cf4
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
